@@ -1,0 +1,48 @@
+<header class="site-header">
+  <div class="container flex items-center justify-between gap-3">
+    <a class="site-logo" href="/">
+      Timeless<span>.</span>
+    </a>
+    <nav class="site-nav">
+      <a href="/">Feed</a>
+      <a href="/database">Database</a>
+    </nav>
+    <button
+      aria-label="Toggle theme"
+      class="theme-toggle"
+      type="button"
+      (click)="toggleTheme()"
+    >
+      <svg
+        aria-hidden="true"
+        fill="none"
+        height="16"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="16"
+      >
+        <circle cx="12" cy="12" r="4" />
+        <path
+          d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"
+        />
+      </svg>
+    </button>
+  </div>
+</header>
+
+<main class="container">
+  <router-outlet />
+</main>
+
+<footer class="site-footer">
+  <div class="container flex justify-between items-center flex-wrap gap-3">
+    <span>Timeless — know the car you buy. Deterministic 200k km repair intelligence.</span>
+    <span class="flex gap-3">
+      <a href="/terms">Terms</a>
+      <a href="/privacy">Privacy</a>
+    </span>
+  </div>
+</footer>

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 90 800 390" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#242834" />
+      <stop offset="60%" stop-color="#13151b" />
+      <stop offset="100%" stop-color="#090a0d" />
+    </radialGradient>
+    <linearGradient id="floorGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#181a22" />
+      <stop offset="40%" stop-color="#0e1015" />
+      <stop offset="100%" stop-color="#07080a" />
+    </linearGradient>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="35%" stop-color="#065f46" />
+      <stop offset="75%" stop-color="#022c22" />
+      <stop offset="100%" stop-color="#0b0d10" />
+    </linearGradient>
+    <linearGradient id="specularGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0)" />
+      <stop offset="30%" stop-color="rgba(16,185,129,0.35)" />
+      <stop offset="60%" stop-color="rgba(255,255,255,0.7)" />
+      <stop offset="85%" stop-color="rgba(16,185,129,0.35)" />
+      <stop offset="100%" stop-color="rgba(255,255,255,0)" />
+    </linearGradient>
+    <linearGradient id="glassGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111827" stop-opacity="0.95" />
+      <stop offset="60%" stop-color="#1f2937" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#374151" stop-opacity="0.7" />
+    </linearGradient>
+    <linearGradient id="lightBeam" x1="100%" y1="50%" x2="0%" y2="50%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.8" />
+      <stop offset="30%" stop-color="#93c5fd" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <filter id="blurShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="16" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bgGlow)" />
+  
+  <g opacity="0.07" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="360" x2="800" y2="360" />
+    <line x1="0" y1="410" x2="800" y2="410" />
+    <line x1="0" y1="450" x2="800" y2="450" />
+    <line x1="200" y1="360" x2="100" y2="500" />
+    <line x1="400" y1="360" x2="400" y2="500" />
+    <line x1="600" y1="360" x2="700" y2="500" />
+  </g>
+
+  <rect y="360" width="800" height="140" fill="url(#floorGrad)" opacity="0.85" />
+  <ellipse cx="400" cy="375" rx="340" ry="24" fill="#000000" opacity="0.92" filter="url(#blurShadow)" />
+  <ellipse cx="400" cy="372" rx="310" ry="12" fill="#000000" opacity="0.98" />
+
+
+
+  <polygon points="120,325 0,310 0,380 120,345" fill="url(#lightBeam)" opacity="0.4" />
+
+  <g id="car">
+    <path d="M 85,348 C 100,325 140,312 180,308 L 270,295 L 330,230 L 540,225 L 630,265 C 660,290 680,320 680,352 C 680,365 670,370 650,370 L 590,370 A 55,55 0 0,0 470,370 L 270,370 A 55,55 0 0,0 150,370 L 100,370 C 85,370 80,360 85,348 Z" fill="url(#bodyGrad)" stroke="#090a0d" stroke-width="2" />
+    <path d="M 335,235 L 535,230 L 620,270 L 615,295 L 280,295 Z" fill="#0f172a" />
+    <path d="M 345,241 L 445,238 L 445,288 L 295,288 Z M 460,237 L 530,234 L 605,270 L 600,288 L 460,288 Z" fill="url(#glassGrad)" stroke="#1e293b" stroke-width="1.5" />
+    <path d="M 85,348 C 100,325 140,312 180,308 L 270,295 L 330,230 L 540,225 L 630,265 C 660,290 680,320 680,352 C 680,365 670,370 650,370 L 590,370 A 55,55 0 0,0 470,370 L 270,370 A 55,55 0 0,0 150,370 L 100,370 C 85,370 80,360 85,348 Z" fill="url(#specularGrad)" opacity="0.65" pointer-events="none" />
+    <path d="M 85,330 C 95,322 115,322 125,325 L 120,342 C 100,342 90,338 85,330 Z" fill="#e0f2fe" stroke="#38bdf8" stroke-width="1.5" />
+    <circle cx="102" cy="332" r="5" fill="#38bdf8" opacity="0.9" />
+    <circle cx="102" cy="332" r="2.5" fill="#ffffff" />
+    <path d="M 725,325 C 735,328 738,338 735,348 L 715,346 C 718,338 720,330 725,325 Z" fill="#ef4444" stroke="#b91c1c" stroke-width="1.5" />
+    <line x1="720" y1="335" x2="734" y2="335" stroke="#fca5a5" stroke-width="2" />
+    <line x1="380" y1="288" x2="380" y2="366" stroke="#0f172a" stroke-width="1.5" opacity="0.85" />
+    <line x1="520" y1="288" x2="520" y2="366" stroke="#0f172a" stroke-width="1.5" opacity="0.85" />
+    <rect x="395" y="308" width="24" height="5" rx="2" fill="#0f172a" stroke="#10b981" stroke-width="0.75" />
+    <rect x="535" y="308" width="24" height="5" rx="2" fill="#0f172a" stroke="#10b981" stroke-width="0.75" />
+    
+      <path d="M 535,225 L 565,225" stroke="#10b981" stroke-width="3" stroke-linecap="round" />
+      <path d="M 190,320 L 640,320" stroke="#10b981" stroke-width="1.8" opacity="0.65" />
+    
+    
+    <g transform="translate(210, 360)">
+      <circle cx="0" cy="0" r="48" fill="#0f1115" stroke="#2a2e39" stroke-width="4" />
+      <circle cx="0" cy="0" r="38" fill="#17191f" stroke="#6ee7b7" stroke-width="2.5" />
+      <circle cx="0" cy="0" r="30" fill="#333742" stroke="#474d5b" stroke-width="1" />
+      <path d="M -8,-24 A 24,24 0 0,1 20,-12" stroke="#ef4444" stroke-width="5" stroke-linecap="round" fill="none" />
+      <circle cx="0" cy="0" r="10" fill="#0b0d11" stroke="#6ee7b7" stroke-width="2" />
+      <circle cx="0" cy="0" r="4" fill="#10b981" />
+      <g stroke="#6ee7b7" stroke-width="2.5" stroke-linecap="round">
+        <line x1="0" y1="-8" x2="0" y2="-36" />
+        <line x1="7.6" y1="-2.5" x2="34.199999999999996" y2="-11.16" />
+        <line x1="4.7" y1="6.5" x2="21.24" y2="29.160000000000004" />
+        <line x1="-4.7" y1="6.5" x2="-21.24" y2="29.160000000000004" />
+        <line x1="-7.6" y1="-2.5" x2="-34.199999999999996" y2="-11.16" />
+      </g>
+    </g>
+  
+    
+    <g transform="translate(530, 360)">
+      <circle cx="0" cy="0" r="48" fill="#0f1115" stroke="#2a2e39" stroke-width="4" />
+      <circle cx="0" cy="0" r="38" fill="#17191f" stroke="#6ee7b7" stroke-width="2.5" />
+      <circle cx="0" cy="0" r="30" fill="#333742" stroke="#474d5b" stroke-width="1" />
+      <path d="M -8,-24 A 24,24 0 0,1 20,-12" stroke="#ef4444" stroke-width="5" stroke-linecap="round" fill="none" />
+      <circle cx="0" cy="0" r="10" fill="#0b0d11" stroke="#6ee7b7" stroke-width="2" />
+      <circle cx="0" cy="0" r="4" fill="#10b981" />
+      <g stroke="#6ee7b7" stroke-width="2.5" stroke-linecap="round">
+        <line x1="0" y1="-8" x2="0" y2="-36" />
+        <line x1="7.6" y1="-2.5" x2="34.199999999999996" y2="-11.16" />
+        <line x1="4.7" y1="6.5" x2="21.24" y2="29.160000000000004" />
+        <line x1="-4.7" y1="6.5" x2="-21.24" y2="29.160000000000004" />
+        <line x1="-7.6" y1="-2.5" x2="-34.199999999999996" y2="-11.16" />
+      </g>
+    </g>
+  
+  </g>
+
+</svg>

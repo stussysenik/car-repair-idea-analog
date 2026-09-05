@@ -1,0 +1,57 @@
+{
+  "name": "timeless",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Timeless — know the car you buy. Deterministic 200k km repair intelligence. Analog + UnoCSS.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "node dist/analog/server/index.mjs",
+    "watch": "vite build --watch",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.app.json"
+  },
+  "dependencies": {
+    "@analogjs/router": "^2.7.1",
+    "@angular/animations": "^20.0.0",
+    "@angular/common": "^20.0.0",
+    "@angular/compiler": "^20.0.0",
+    "@angular/core": "^20.0.0",
+    "@angular/forms": "^20.0.0",
+    "@angular/platform-browser": "^20.0.0",
+    "@angular/platform-server": "^20.0.0",
+    "@angular/router": "^20.0.0",
+    "better-sqlite3": "^13.0.3",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.3.0",
+    "zone.js": "~0.15.0"
+  },
+  "devDependencies": {
+    "@analogjs/platform": "^2.7.1",
+    "@analogjs/vite-plugin-angular": "^2.7.1",
+    "@analogjs/vitest-angular": "^2.7.1",
+    "@angular-devkit/build-angular": "^20.0.0",
+    "@angular/build": "^20.0.0",
+    "@angular/cli": "^20.0.0",
+    "@angular/compiler-cli": "^20.0.0",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^26.2.0",
+    "@unocss/preset-wind4": "^66.8.1",
+    "@unocss/reset": "^66.8.1",
+    "@unocss/vite": "^66.8.1",
+    "esbuild": "^0.27.7",
+    "front-matter": "^4.0.2",
+    "h3": "^1.15.11",
+    "jsdom": "^22.0.0",
+    "typescript": "~5.8.0",
+    "unocss": "^66.8.1",
+    "vite": "^7.0.0",
+    "vite-tsconfig-paths": "^4.2.0",
+    "vitest": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=20.19.1"
+  }
+}
